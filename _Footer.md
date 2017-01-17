@@ -1,1 +1,1 @@
-SamyKam v1.0
+SamyKam Beta v1.0
